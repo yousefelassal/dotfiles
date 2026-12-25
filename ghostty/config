@@ -32,6 +32,7 @@ quick-terminal-autohide = true
 
 # misc.
 alpha-blending = native
+shell-integration-features = ssh-terminfo,ssh-env
 
 # keybinds
 keybind = ctrl+h=goto_split:left
